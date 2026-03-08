@@ -1,0 +1,104 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.6.0/schema.json",
+  "name": "c6c1183eef70f48d7471",
+  "position": {
+    "x": 711.00303951367789,
+    "y": 274.28571428571428,
+    "z": 3000,
+    "height": 445.47112462006083,
+    "width": 568.99696048632222,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "pieChart",
+    "query": {
+      "queryState": {
+        "Y": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "activity_indoor_riding"
+                        }
+                      },
+                      "Property": "Calories (kcal) - Vélo à air"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(activity_indoor_riding.Calories (kcal) - Vélo à air)",
+              "nativeQueryRef": "Somme de Calories (kcal) - Vélo à air"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "activity_swimming"
+                        }
+                      },
+                      "Property": "Calories (kcal) - Natation"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(activity_swimming.Calories (kcal) - Natation)",
+              "nativeQueryRef": "Somme de Calories (kcal) - Natation"
+            },
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "activity_tennis"
+                        }
+                      },
+                      "Property": "Calories (kcal) - Tennis"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(activity_tennis.Calories (kcal) - Tennis)",
+              "nativeQueryRef": "Somme de Calories (kcal) - Tennis"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Aggregation": {
+                "Expression": {
+                  "Column": {
+                    "Expression": {
+                      "SourceRef": {
+                        "Entity": "activity_indoor_riding"
+                      }
+                    },
+                    "Property": "Calories (kcal) - Vélo à air"
+                  }
+                },
+                "Function": 0
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

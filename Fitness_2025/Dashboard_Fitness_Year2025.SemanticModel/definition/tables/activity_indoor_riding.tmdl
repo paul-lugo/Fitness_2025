@@ -1,0 +1,241 @@
+table activity_indoor_riding
+	lineageTag: 881e9a1a-ed93-48a8-9e21-0d1d8e7192f9
+
+	column Category
+		dataType: string
+		lineageTag: 6db129f4-dcb0-4855-afaf-79cbd3e77f30
+		summarizeBy: none
+		sourceColumn: Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column Date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 699f0d2c-8627-40f4-9260-32dc9fe17c97
+		summarizeBy: none
+		sourceColumn: Date
+
+		variation Variation
+			isDefault
+			relationship: f919f658-6257-42e0-ac30-606c90c5eb6d
+			defaultHierarchy: LocalDateTable_9bd0c127-1d16-42d4-81e6-6cb1e7223f3d.'Hiérarchie de dates'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column 'Calories (kcal) - Vélo à air'
+		dataType: int64
+		formatString: 0
+		lineageTag: 8b8d1417-ff85-460e-8da7-52bc08db3ad7
+		summarizeBy: sum
+		sourceColumn: Calories (kcal) - Vélo à air
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Heures de Vélo à air'
+		dataType: double
+		lineageTag: 80bcda19-35db-4ca1-a2ab-5c720d1a89df
+		summarizeBy: sum
+		sourceColumn: Heures de Vélo à air
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column Time
+		dataType: dateTime
+		formatString: Long Time
+		lineageTag: 0815af13-8c04-46f8-afb5-71603c2c87d4
+		summarizeBy: none
+		sourceColumn: Time
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column 'UpdateTime (Timestamp)'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: a998dcd1-03f7-4f35-903d-066075bfd081
+		summarizeBy: none
+		sourceColumn: UpdateTime (Timestamp)
+
+		variation Variation
+			isDefault
+			relationship: c0c06a7b-ba62-403d-b771-6803b075babe
+			defaultHierarchy: LocalDateTable_79f3e763-2925-4b3f-b98a-b88e4b807148.'Hiérarchie de dates'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Avg_HRM (bpm)'
+		dataType: string
+		lineageTag: 7fe7f81f-c3d1-4227-8484-e8312d25ab98
+		summarizeBy: none
+		sourceColumn: Avg_HRM (bpm)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Duration (s)'
+		dataType: int64
+		formatString: 0
+		lineageTag: 77517dc0-6f0d-49a0-b3c8-d1565be86084
+		summarizeBy: sum
+		sourceColumn: Duration (s)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'End_Time (Timestamp)'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: d2026b0d-05af-4d89-aeee-de05799517d3
+		summarizeBy: none
+		sourceColumn: End_Time (Timestamp)
+
+		variation Variation
+			isDefault
+			relationship: cecd04d2-0e7a-415b-a24c-d7ef54763375
+			defaultHierarchy: LocalDateTable_56eb98c7-659f-4541-9ebd-9133e9e95829.'Hiérarchie de dates'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'HRM_Aerobic_Duration (s)'
+		dataType: string
+		lineageTag: fbe73b9b-edb6-4076-8100-3a04986ea95d
+		summarizeBy: none
+		sourceColumn: HRM_Aerobic_Duration (s)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'HRM_Fat_Burning_Duration (s)'
+		dataType: string
+		lineageTag: 0e068a21-c875-4ada-9f6a-e01ae2b7f85c
+		summarizeBy: none
+		sourceColumn: HRM_Fat_Burning_Duration (s)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'HRM_Warm_Up_Duration (s)'
+		dataType: string
+		lineageTag: 88c57141-5a94-4d16-b2af-8b3bc6d2d080
+		summarizeBy: none
+		sourceColumn: HRM_Warm_Up_Duration (s)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Max_HRM (bpm)'
+		dataType: string
+		lineageTag: 72ddad2e-5064-4a99-b266-6a28c4d0a988
+		summarizeBy: none
+		sourceColumn: Max_HRM (bpm)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Min_HRM (bpm)'
+		dataType: string
+		lineageTag: 74c2cd09-6319-4e82-9b5a-628ff15594e3
+		summarizeBy: none
+		sourceColumn: Min_HRM (bpm)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Start_Time (Timestamp)'
+		dataType: int64
+		formatString: 0
+		lineageTag: 499356a6-e909-4d12-a01b-2f78fd2dfa0b
+		summarizeBy: sum
+		sourceColumn: Start_Time (Timestamp)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Time (s)'
+		dataType: int64
+		formatString: 0
+		lineageTag: 33e5c788-1775-41cf-b2f1-2b9291b0b1ec
+		summarizeBy: sum
+		sourceColumn: Time (s)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Anaerobic_Train_Effect (score)'
+		dataType: string
+		lineageTag: 786a881d-3082-4b81-8e4f-13466e8cdb7d
+		summarizeBy: none
+		sourceColumn: Anaerobic_Train_Effect (score)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Recover_Time (h)'
+		dataType: string
+		lineageTag: 8239cec4-2de6-4790-9eb4-0b6d95035426
+		summarizeBy: none
+		sourceColumn: Recover_Time (h)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Total_Calories (kcal)'
+		dataType: string
+		lineageTag: 3c776545-7881-43e6-a7cb-1175b9f3f146
+		summarizeBy: none
+		sourceColumn: Total_Calories (kcal)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Train_Effect (score)'
+		dataType: string
+		lineageTag: 6f3251e6-d810-4419-a3c7-fcb05d44f6af
+		summarizeBy: none
+		sourceColumn: Train_Effect (score)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Train_Load (score)'
+		dataType: string
+		lineageTag: 422f9837-457e-4cb0-ad32-5fbfbaab7530
+		summarizeBy: none
+		sourceColumn: Train_Load (score)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Train_Load_Level (level)'
+		dataType: string
+		lineageTag: d1fdbe42-1602-482c-beca-8e736de62204
+		summarizeBy: none
+		sourceColumn: Train_Load_Level (level)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Vitality (score)'
+		dataType: string
+		lineageTag: 62b3f29b-4526-473d-9519-4a69f2867cb8
+		summarizeBy: none
+		sourceColumn: Vitality (score)
+
+		annotation SummarizationSetBy = Automatic
+
+	partition activity_indoor_riding = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\paulv\OneDrive\Bureau\Python-Class\PythonClassOct\Fitness_2025\activity_indoor_riding.csv"),[Delimiter=",", Columns=26, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"En-têtes promus" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Type modifié" = Table.TransformColumnTypes(#"En-têtes promus",{{"Key", type text}, {"Time (Datetime)", type datetime}, {"Category", type text}, {"UpdateTime (Timestamp)", type datetime}, {"Avg_HRM (bpm)", type text}, {"Calories (kcal)", Int64.Type}, {"Duration (s)", Int64.Type}, {"End_Time (Timestamp)", type datetime}, {"HRM_Aerobic_Duration (s)", type text}, {"HRM_Fat_Burning_Duration (s)", type text}, {"HRM_Warm_Up_Duration (s)", type text}, {"Max_HRM (bpm)", type text}, {"Min_HRM (bpm)", type text}, {"Proto_Type", Int64.Type}, {"Sport_Type", Int64.Type}, {"Start_Time (Timestamp)", Int64.Type}, {"Time (s)", Int64.Type}, {"Timezone (Offset)", Int64.Type}, {"Version", Int64.Type}, {"Anaerobic_Train_Effect (score)", type text}, {"Recover_Time (h)", type text}, {"Total_Calories (kcal)", type text}, {"Train_Effect (score)", type text}, {"Train_Load (score)", type text}, {"Train_Load_Level (level)", type text}, {"Vitality (score)", type text}}),
+				    #"Colonnes supprimées" = Table.RemoveColumns(#"Type modifié",{"Key"}),
+				    #"Colonnes permutées" = Table.ReorderColumns(#"Colonnes supprimées",{"Category", "Time (Datetime)", "UpdateTime (Timestamp)", "Avg_HRM (bpm)", "Calories (kcal)", "Duration (s)", "End_Time (Timestamp)", "HRM_Aerobic_Duration (s)", "HRM_Fat_Burning_Duration (s)", "HRM_Warm_Up_Duration (s)", "Max_HRM (bpm)", "Min_HRM (bpm)", "Proto_Type", "Sport_Type", "Start_Time (Timestamp)", "Time (s)", "Timezone (Offset)", "Version", "Anaerobic_Train_Effect (score)", "Recover_Time (h)", "Total_Calories (kcal)", "Train_Effect (score)", "Train_Load (score)", "Train_Load_Level (level)", "Vitality (score)"}),
+				    #"Colonnes supprimées1" = Table.RemoveColumns(#"Colonnes permutées",{"Proto_Type", "Sport_Type", "Timezone (Offset)", "Version"}),
+				    #"Fractionner la colonne par délimiteur" = Table.SplitColumn(Table.TransformColumnTypes(#"Colonnes supprimées1", {{"Time (Datetime)", type text}}, "fr-FR"), "Time (Datetime)", Splitter.SplitTextByDelimiter(" ", QuoteStyle.Csv), {"Time (Datetime).1", "Time (Datetime).2"}),
+				    #"Type modifié1" = Table.TransformColumnTypes(#"Fractionner la colonne par délimiteur",{{"Time (Datetime).1", type date}, {"Time (Datetime).2", type time}}),
+				    #"Colonnes renommées" = Table.RenameColumns(#"Type modifié1",{{"Time (Datetime).1", "Date"}, {"Time (Datetime).2", "Time"}}),
+				    #"Colonnes permutées1" = Table.ReorderColumns(#"Colonnes renommées",{"Category", "Date", "Calories (kcal)", "Time", "UpdateTime (Timestamp)", "Avg_HRM (bpm)", "Duration (s)", "End_Time (Timestamp)", "HRM_Aerobic_Duration (s)", "HRM_Fat_Burning_Duration (s)", "HRM_Warm_Up_Duration (s)", "Max_HRM (bpm)", "Min_HRM (bpm)", "Start_Time (Timestamp)", "Time (s)", "Anaerobic_Train_Effect (score)", "Recover_Time (h)", "Total_Calories (kcal)", "Train_Effect (score)", "Train_Load (score)", "Train_Load_Level (level)", "Vitality (score)"}),
+				    #"Division insérée" = Table.AddColumn(#"Colonnes permutées1", "Division", each [#"Duration (s)"] / 3600, type number),
+				    #"Colonnes permutées2" = Table.ReorderColumns(#"Division insérée",{"Category", "Date", "Calories (kcal)", "Division", "Time", "UpdateTime (Timestamp)", "Avg_HRM (bpm)", "Duration (s)", "End_Time (Timestamp)", "HRM_Aerobic_Duration (s)", "HRM_Fat_Burning_Duration (s)", "HRM_Warm_Up_Duration (s)", "Max_HRM (bpm)", "Min_HRM (bpm)", "Start_Time (Timestamp)", "Time (s)", "Anaerobic_Train_Effect (score)", "Recover_Time (h)", "Total_Calories (kcal)", "Train_Effect (score)", "Train_Load (score)", "Train_Load_Level (level)", "Vitality (score)"}),
+				    #"Colonnes renommées1" = Table.RenameColumns(#"Colonnes permutées2",{{"Division", "Heures de Vélo à air"}, {"Calories (kcal)", "Calories (kcal) - Vélo à air"}}),
+				    #"Type modifié2" = Table.TransformColumnTypes(#"Colonnes renommées1",{{"Calories (kcal) - Vélo à air", Int64.Type}})
+				in
+				    #"Type modifié2"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

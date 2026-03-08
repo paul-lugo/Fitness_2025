@@ -1,0 +1,81 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.6.0/schema.json",
+  "name": "236b95bad07eae506432",
+  "position": {
+    "x": 142.00607902735564,
+    "y": 481.45896656534956,
+    "z": 3000,
+    "height": 138.11550151975683,
+    "width": 311.24620060790272,
+    "tabOrder": 3000
+  },
+  "visual": {
+    "visualType": "card",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Aggregation": {
+                  "Expression": {
+                    "Column": {
+                      "Expression": {
+                        "SourceRef": {
+                          "Entity": "activity_swimming"
+                        }
+                      },
+                      "Property": "Heures de Natation"
+                    }
+                  },
+                  "Function": 0
+                }
+              },
+              "queryRef": "Sum(activity_swimming.Heures)",
+              "nativeQueryRef": "Somme de Duration (Heure)"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Aggregation": {
+                "Expression": {
+                  "Column": {
+                    "Expression": {
+                      "SourceRef": {
+                        "Entity": "activity_swimming"
+                      }
+                    },
+                    "Property": "Heures de Natation"
+                  }
+                },
+                "Function": 0
+              }
+            },
+            "direction": "Descending"
+          }
+        ],
+        "isDefaultSort": true
+      }
+    },
+    "objects": {
+      "labels": [
+        {
+          "properties": {
+            "labelDisplayUnits": {
+              "expr": {
+                "Literal": {
+                  "Value": "1L"
+                }
+              }
+            }
+          }
+        }
+      ]
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

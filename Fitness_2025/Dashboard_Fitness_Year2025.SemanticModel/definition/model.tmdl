@@ -1,0 +1,30 @@
+model Model
+	culture: fr-FR
+	defaultPowerBIDataSourceVersion: powerBI_V3
+	sourceQueryCulture: fr-FR
+	dataAccessOptions
+		legacyRedirects
+		returnErrorValuesAsNull
+
+annotation __PBI_TimeIntelligenceEnabled = 1
+
+annotation PBI_QueryOrder = ["activity_swimming","activity_tennis","activity_indoor_riding"]
+
+annotation PBI_ProTooling = ["DevMode"]
+
+ref table activity_swimming
+ref table DateTableTemplate_da3d2497-d792-457a-8369-da2ed0ca2017
+ref table LocalDateTable_a5a33503-8623-4063-80d9-9acb57076074
+ref table LocalDateTable_c4b0976a-2208-477e-b292-1b56af49a45e
+ref table LocalDateTable_42bf578d-5491-41a0-a3ba-983ea2900a38
+ref table activity_tennis
+ref table LocalDateTable_410394dd-9994-4cba-8978-83c287cba0a0
+ref table LocalDateTable_47915862-08e5-41e8-8003-a618f5bb0301
+ref table activity_indoor_riding
+ref table LocalDateTable_9bd0c127-1d16-42d4-81e6-6cb1e7223f3d
+ref table LocalDateTable_79f3e763-2925-4b3f-b98a-b88e4b807148
+ref table LocalDateTable_56eb98c7-659f-4541-9ebd-9133e9e95829
+ref table LocalDateTable_1b2e0caa-555f-459c-b196-ccdcb8286e51
+
+ref cultureInfo fr-FR
+

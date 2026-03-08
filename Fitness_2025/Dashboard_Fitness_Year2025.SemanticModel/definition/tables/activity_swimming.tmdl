@@ -1,0 +1,286 @@
+table activity_swimming
+	lineageTag: 020fad9d-8a29-4be0-aea9-4f4fef12e2e1
+
+	column Category
+		dataType: string
+		lineageTag: c51d659b-1368-4d11-a52b-0e0381798b28
+		summarizeBy: none
+		sourceColumn: Category
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'UpdateTime (Timestamp)'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: df45b538-82c4-4ff9-bdea-6fda3b806746
+		summarizeBy: none
+		sourceColumn: UpdateTime (Timestamp)
+
+		variation Variation
+			isDefault
+			relationship: 7de5f3b7-17ac-41f6-95cb-7b80b9f462e3
+			defaultHierarchy: LocalDateTable_a5a33503-8623-4063-80d9-9acb57076074.'Hiérarchie de dates'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Calories (kcal) - Natation'
+		dataType: int64
+		formatString: 0
+		lineageTag: a12b4b1e-6a60-4eed-a062-919279a39513
+		summarizeBy: sum
+		sourceColumn: Calories (kcal) - Natation
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Duration (s)'
+		dataType: int64
+		formatString: 0
+		lineageTag: 20437be6-4cc9-4883-ae17-c007f854a82b
+		summarizeBy: sum
+		sourceColumn: Duration (s)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'End_Time (Timestamp)'
+		dataType: dateTime
+		formatString: General Date
+		lineageTag: f946e8e9-00c8-4a18-8041-4b2037483231
+		summarizeBy: none
+		sourceColumn: End_Time (Timestamp)
+
+		variation Variation
+			isDefault
+			relationship: 1fe49660-2556-4e61-b880-fafa3e5d6cdc
+			defaultHierarchy: LocalDateTable_c4b0976a-2208-477e-b292-1b56af49a45e.'Hiérarchie de dates'
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Start_Time (Timestamp)'
+		dataType: int64
+		formatString: 0
+		lineageTag: 3b510885-ea9a-469b-8fdb-44e93518b988
+		summarizeBy: sum
+		sourceColumn: Start_Time (Timestamp)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Time (s)'
+		dataType: int64
+		formatString: 0
+		lineageTag: 84d372b6-175c-40e8-8aa9-7c8450a82f8e
+		summarizeBy: sum
+		sourceColumn: Time (s)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Vitality (score)'
+		dataType: string
+		lineageTag: fff0ad1a-06b8-4a38-8a40-46fa33c3625c
+		summarizeBy: none
+		sourceColumn: Vitality (score)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Max_Pace (min/km)'
+		dataType: string
+		lineageTag: 2cd0c0eb-f2ab-4334-a679-5f5292825984
+		summarizeBy: none
+		sourceColumn: Max_Pace (min/km)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Min_Pace (min/km)'
+		dataType: string
+		lineageTag: 985cf0e3-c324-42d0-86ac-ed9d06b149d5
+		summarizeBy: none
+		sourceColumn: Min_Pace (min/km)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Avg_Pace (min/km)'
+		dataType: string
+		lineageTag: 1765d9b8-e34d-4c91-9c74-0ea5688c8ac7
+		summarizeBy: none
+		sourceColumn: Avg_Pace (min/km)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Best_SWOLF (score)'
+		dataType: string
+		lineageTag: 49e736c9-70fb-4fe1-9f46-44af7837b1a7
+		summarizeBy: none
+		sourceColumn: Best_SWOLF (score)
+
+		annotation SummarizationSetBy = Automatic
+
+	column Main_Posture
+		dataType: string
+		lineageTag: e3657a9b-cbab-41cf-a5d2-501234640274
+		summarizeBy: none
+		sourceColumn: Main_Posture
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Max_Stroke_Freq (strokes/min)'
+		dataType: string
+		lineageTag: 1b41ab56-41b8-4bbf-b144-9378e36e386f
+		summarizeBy: none
+		sourceColumn: Max_Stroke_Freq (strokes/min)
+
+		annotation SummarizationSetBy = Automatic
+
+	column Date
+		dataType: dateTime
+		formatString: Long Date
+		lineageTag: 7ac75934-b9c7-4616-b39d-2b9b6ba7b86e
+		summarizeBy: none
+		sourceColumn: Date
+
+		variation Variation
+			isDefault
+			relationship: c3cd910e-1356-424d-9c2b-0ffda614f059
+			defaultHierarchy: LocalDateTable_42bf578d-5491-41a0-a3ba-983ea2900a38.'Hiérarchie de dates'
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Date
+
+	column Time
+		dataType: dateTime
+		formatString: Long Time
+		lineageTag: 95e7b935-bd8e-4f60-bf74-0c8c0ed404de
+		summarizeBy: none
+		sourceColumn: Time
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation UnderlyingDateTimeDataType = Time
+
+	column 'Distance (m)'
+		dataType: int64
+		formatString: 0
+		lineageTag: e5c7c0ce-b002-475c-a754-919e8229eb24
+		summarizeBy: sum
+		sourceColumn: Distance (m)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Stroke_Count (count)'
+		dataType: int64
+		formatString: 0
+		lineageTag: 089a50fe-151f-4523-8b72-044d8788f4f5
+		summarizeBy: sum
+		sourceColumn: Stroke_Count (count)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Avg_SWOLF (score)'
+		dataType: int64
+		formatString: 0
+		lineageTag: ed6af0fd-0a2c-4410-a595-b5ecffa108e9
+		summarizeBy: sum
+		sourceColumn: Avg_SWOLF (score)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Turn_Count (count)'
+		dataType: int64
+		formatString: 0
+		lineageTag: aa7fcf1c-bf1c-4e14-a251-87f3abecf33a
+		summarizeBy: sum
+		sourceColumn: Turn_Count (count)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Total_Calories (kcal)'
+		dataType: int64
+		formatString: 0
+		lineageTag: 3262c0f5-b4fc-49ab-b135-b7ebf9fc40f7
+		summarizeBy: sum
+		sourceColumn: Total_Calories (kcal)
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Duration (s) - Copier'
+		dataType: int64
+		formatString: 0
+		lineageTag: e7805f3f-80b2-40ce-be7b-9cbdd2489399
+		summarizeBy: sum
+		sourceColumn: Duration (s) - Copier
+
+		annotation SummarizationSetBy = Automatic
+
+	column 'Heures de Natation'
+		dataType: double
+		lineageTag: 89988ae5-b480-49d1-a17a-89ce399739f6
+		summarizeBy: sum
+		sourceColumn: Heures de Natation
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Distance (Km)'
+		dataType: double
+		lineageTag: aeabc095-9de0-45bf-ba60-f07c5a4ce880
+		summarizeBy: sum
+		sourceColumn: Distance (Km)
+
+		annotation SummarizationSetBy = Automatic
+
+		annotation PBI_FormatHint = {"isGeneralNumber":true}
+
+	column 'Type de nage'
+		dataType: string
+		lineageTag: faa2da25-d4cd-4672-a8c2-830d5667e69e
+		summarizeBy: none
+		sourceColumn: Type de nage
+
+		annotation SummarizationSetBy = Automatic
+
+	partition activity_swimming = m
+		mode: import
+		source =
+				let
+				    Source = Csv.Document(File.Contents("C:\Users\paulv\OneDrive\Bureau\Python-Class\PythonClassOct\Fitness_2025\activity_swimming.csv"),[Delimiter=",", Columns=25, Encoding=1252, QuoteStyle=QuoteStyle.None]),
+				    #"En-têtes promus" = Table.PromoteHeaders(Source, [PromoteAllScalars=true]),
+				    #"Type modifié" = Table.TransformColumnTypes(#"En-têtes promus",{{"Key", type text}, {"Time (Datetime)", type datetime}, {"Category", type text}, {"UpdateTime (Timestamp)", type datetime}, {"Calories (kcal)", Int64.Type}, {"Distance (m)", type text}, {"Duration (s)", Int64.Type}, {"End_Time (Timestamp)", type datetime}, {"Proto_Type", Int64.Type}, {"Sport_Type", Int64.Type}, {"Start_Time (Timestamp)", Int64.Type}, {"Time (s)", Int64.Type}, {"Timezone (Offset)", Int64.Type}, {"Version", Int64.Type}, {"Total_Calories (kcal)", type text}, {"Vitality (score)", type text}, {"Max_Pace (min/km)", type text}, {"Min_Pace (min/km)", type text}, {"Avg_Pace (min/km)", type text}, {"Avg_SWOLF (score)", type text}, {"Best_SWOLF (score)", type text}, {"Main_Posture", type text}, {"Max_Stroke_Freq (strokes/min)", type text}, {"Stroke_Count (count)", type text}, {"Turn_Count (count)", type text}}),
+				    #"Colonnes supprimées" = Table.RemoveColumns(#"Type modifié",{"Key", "Proto_Type", "Sport_Type", "Timezone (Offset)", "Version"}),
+				    #"Fractionner la colonne par délimiteur" = Table.SplitColumn(Table.TransformColumnTypes(#"Colonnes supprimées", {{"Time (Datetime)", type text}}, "fr-FR"), "Time (Datetime)", Splitter.SplitTextByDelimiter(" ", QuoteStyle.Csv), {"Time (Datetime).1", "Time (Datetime).2"}),
+				    #"Type modifié1" = Table.TransformColumnTypes(#"Fractionner la colonne par délimiteur",{{"Time (Datetime).1", type date}, {"Time (Datetime).2", type time}}),
+				    #"Colonnes renommées" = Table.RenameColumns(#"Type modifié1",{{"Time (Datetime).1", "Date"}, {"Time (Datetime).2", "Time"}}),
+				    #"Colonnes permutées" = Table.ReorderColumns(#"Colonnes renommées",{"Category", "Date", "Time", "Calories (kcal)", "Distance (m)", "Duration (s)", "Avg_Pace (min/km)", "Stroke_Count (count)", "Avg_SWOLF (score)", "Turn_Count (count)", "UpdateTime (Timestamp)", "End_Time (Timestamp)", "Start_Time (Timestamp)", "Time (s)", "Total_Calories (kcal)", "Vitality (score)", "Max_Pace (min/km)", "Min_Pace (min/km)", "Best_SWOLF (score)", "Main_Posture", "Max_Stroke_Freq (strokes/min)"}),
+				    #"Fractionner la colonne par délimiteur1" = Table.SplitColumn(#"Colonnes permutées", "Distance (m)", Splitter.SplitTextByDelimiter(".", QuoteStyle.Csv), {"Distance (m).1", "Distance (m).2"}),
+				    #"Colonnes supprimées1" = Table.RemoveColumns(#"Fractionner la colonne par délimiteur1",{"Distance (m).2"}),
+				    #"Type modifié2" = Table.TransformColumnTypes(#"Colonnes supprimées1",{{"Distance (m).1", Int64.Type}, {"Duration (s)", Int64.Type}}),
+				    #"Fractionner la colonne par délimiteur2" = Table.SplitColumn(#"Type modifié2", "Stroke_Count (count)", Splitter.SplitTextByDelimiter(".", QuoteStyle.Csv), {"Stroke_Count (count).1", "Stroke_Count (count).2"}),
+				    #"Type modifié3" = Table.TransformColumnTypes(#"Fractionner la colonne par délimiteur2",{{"Stroke_Count (count).1", Int64.Type}, {"Stroke_Count (count).2", Int64.Type}}),
+				    #"Colonnes supprimées2" = Table.RemoveColumns(#"Type modifié3",{"Stroke_Count (count).2"}),
+				    #"Fractionner la colonne par délimiteur3" = Table.SplitColumn(#"Colonnes supprimées2", "Avg_SWOLF (score)", Splitter.SplitTextByDelimiter(".", QuoteStyle.Csv), {"Avg_SWOLF (score).1", "Avg_SWOLF (score).2"}),
+				    #"Type modifié4" = Table.TransformColumnTypes(#"Fractionner la colonne par délimiteur3",{{"Avg_SWOLF (score).1", Int64.Type}, {"Avg_SWOLF (score).2", Int64.Type}}),
+				    #"Colonnes supprimées3" = Table.RemoveColumns(#"Type modifié4",{"Avg_SWOLF (score).2"}),
+				    #"Colonnes renommées1" = Table.RenameColumns(#"Colonnes supprimées3",{{"Avg_SWOLF (score).1", "Avg_SWOLF (score)"}, {"Stroke_Count (count).1", "Stroke_Count (count)"}}),
+				    #"Fractionner la colonne par délimiteur4" = Table.SplitColumn(#"Colonnes renommées1", "Turn_Count (count)", Splitter.SplitTextByDelimiter(".", QuoteStyle.Csv), {"Turn_Count (count).1", "Turn_Count (count).2"}),
+				    #"Type modifié5" = Table.TransformColumnTypes(#"Fractionner la colonne par délimiteur4",{{"Turn_Count (count).1", Int64.Type}, {"Turn_Count (count).2", Int64.Type}}),
+				    #"Colonnes supprimées4" = Table.RemoveColumns(#"Type modifié5",{"Turn_Count (count).2"}),
+				    #"Colonnes renommées2" = Table.RenameColumns(#"Colonnes supprimées4",{{"Turn_Count (count).1", "Turn_Count (count)"}}),
+				    #"Fractionner la colonne par délimiteur5" = Table.SplitColumn(#"Colonnes renommées2", "Total_Calories (kcal)", Splitter.SplitTextByDelimiter(".", QuoteStyle.Csv), {"Total_Calories (kcal).1", "Total_Calories (kcal).2"}),
+				    #"Type modifié6" = Table.TransformColumnTypes(#"Fractionner la colonne par délimiteur5",{{"Total_Calories (kcal).1", Int64.Type}, {"Total_Calories (kcal).2", Int64.Type}}),
+				    #"Colonnes supprimées5" = Table.RemoveColumns(#"Type modifié6",{"Total_Calories (kcal).2"}),
+				    #"Colonnes renommées3" = Table.RenameColumns(#"Colonnes supprimées5",{{"Total_Calories (kcal).1", "Total_Calories (kcal)"}}),
+				    #"Duplication de la colonne" = Table.DuplicateColumn(#"Colonnes renommées3", "Duration (s)", "Duration (s) - Copier"),
+				    #"Division insérée" = Table.AddColumn(#"Duplication de la colonne", "Division", each [#"Duration (s) - Copier"] / 3600, type number),
+				    #"Type modifié7" = Table.TransformColumnTypes(#"Division insérée",{{"Division", type number}}),
+				    #"Colonnes renommées4" = Table.RenameColumns(#"Type modifié7",{{"Division", "Heures"}}),
+				    #"Division insérée1" = Table.AddColumn(#"Colonnes renommées4", "Division", each [#"Distance (m).1"] / 1000, type number),
+				    #"Colonnes renommées5" = Table.RenameColumns(#"Division insérée1",{{"Division", "Distance (Km)"}, {"Heures", "Duration (Heure)"}, {"Distance (m).1", "Distance (m)"}}),
+				    #"Colonne conditionnelle ajoutée" = Table.AddColumn(#"Colonnes renommées5", "Personnalisé", each if [Main_Posture] = "0.0" then "Brasse" else if [Main_Posture] = "1.0" then "Dos Crawlé" else if [Main_Posture] = "2.0" then "Papillon" else if [Main_Posture] = "3.0" then "Nage libre" else null),
+				    #"Colonnes renommées6" = Table.RenameColumns(#"Colonne conditionnelle ajoutée",{{"Personnalisé", "Type de nage"}, {"Duration (Heure)", "Heures de Natation"}, {"Calories (kcal)", "Calories (kcal) - Natation"}}),
+				    #"Type modifié8" = Table.TransformColumnTypes(#"Colonnes renommées6",{{"Calories (kcal) - Natation", Int64.Type}})
+				in
+				    #"Type modifié8"
+
+	annotation PBI_NavigationStepName = Navigation
+
+	annotation PBI_ResultType = Table
+

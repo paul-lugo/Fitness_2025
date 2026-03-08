@@ -1,0 +1,55 @@
+{
+  "$schema": "https://developer.microsoft.com/json-schemas/fabric/item/report/definition/visualContainer/2.6.0/schema.json",
+  "name": "39df97736b86991036cc",
+  "position": {
+    "x": 464.92401215805472,
+    "y": 501.88449848024317,
+    "z": 6000,
+    "height": 129.36170212765958,
+    "width": 119.63525835866263,
+    "tabOrder": 6000
+  },
+  "visual": {
+    "visualType": "tableEx",
+    "query": {
+      "queryState": {
+        "Values": {
+          "projections": [
+            {
+              "field": {
+                "Column": {
+                  "Expression": {
+                    "SourceRef": {
+                      "Entity": "activity_swimming"
+                    }
+                  },
+                  "Property": "Type de nage"
+                }
+              },
+              "queryRef": "activity_swimming.Posture (style)",
+              "nativeQueryRef": "Type de nage"
+            }
+          ]
+        }
+      },
+      "sortDefinition": {
+        "sort": [
+          {
+            "field": {
+              "Column": {
+                "Expression": {
+                  "SourceRef": {
+                    "Entity": "activity_swimming"
+                  }
+                },
+                "Property": "Type de nage"
+              }
+            },
+            "direction": "Ascending"
+          }
+        ]
+      }
+    },
+    "drillFilterOtherVisuals": true
+  }
+}

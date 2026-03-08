@@ -1,0 +1,45 @@
+relationship 7de5f3b7-17ac-41f6-95cb-7b80b9f462e3
+	joinOnDateBehavior: datePartOnly
+	fromColumn: activity_swimming.'UpdateTime (Timestamp)'
+	toColumn: LocalDateTable_a5a33503-8623-4063-80d9-9acb57076074.Date
+
+relationship 1fe49660-2556-4e61-b880-fafa3e5d6cdc
+	joinOnDateBehavior: datePartOnly
+	fromColumn: activity_swimming.'End_Time (Timestamp)'
+	toColumn: LocalDateTable_c4b0976a-2208-477e-b292-1b56af49a45e.Date
+
+relationship c3cd910e-1356-424d-9c2b-0ffda614f059
+	joinOnDateBehavior: datePartOnly
+	fromColumn: activity_swimming.Date
+	toColumn: LocalDateTable_42bf578d-5491-41a0-a3ba-983ea2900a38.Date
+
+relationship 4746511c-fe60-4b95-bdac-311361abb4ad
+	joinOnDateBehavior: datePartOnly
+	fromColumn: activity_tennis.'UpdateTime (Timestamp)'
+	toColumn: LocalDateTable_410394dd-9994-4cba-8978-83c287cba0a0.Date
+
+relationship da78462d-33d2-42b5-a67c-39a693469787
+	joinOnDateBehavior: datePartOnly
+	fromColumn: activity_tennis.'End_Time (Timestamp)'
+	toColumn: LocalDateTable_47915862-08e5-41e8-8003-a618f5bb0301.Date
+
+relationship f919f658-6257-42e0-ac30-606c90c5eb6d
+	joinOnDateBehavior: datePartOnly
+	fromColumn: activity_indoor_riding.Date
+	toColumn: LocalDateTable_9bd0c127-1d16-42d4-81e6-6cb1e7223f3d.Date
+
+relationship c0c06a7b-ba62-403d-b771-6803b075babe
+	joinOnDateBehavior: datePartOnly
+	fromColumn: activity_indoor_riding.'UpdateTime (Timestamp)'
+	toColumn: LocalDateTable_79f3e763-2925-4b3f-b98a-b88e4b807148.Date
+
+relationship cecd04d2-0e7a-415b-a24c-d7ef54763375
+	joinOnDateBehavior: datePartOnly
+	fromColumn: activity_indoor_riding.'End_Time (Timestamp)'
+	toColumn: LocalDateTable_56eb98c7-659f-4541-9ebd-9133e9e95829.Date
+
+relationship a135333c-7695-4e22-adca-7f050c839ea8
+	joinOnDateBehavior: datePartOnly
+	fromColumn: activity_tennis.Date
+	toColumn: LocalDateTable_1b2e0caa-555f-459c-b196-ccdcb8286e51.Date
+
