@@ -92,7 +92,7 @@ pip install pandas
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/YOUR_USERNAME/YOUR_REPO_NAME.git
+   git clone https://github.com/paul-lugo/Fitness_2025
    ```
 2. Open `notebooks/fitness_cleaning.ipynb` in VS Code or Jupyter
 3. Run all cells to reproduce the cleaned CSV files
